@@ -2,5 +2,6 @@ id      = "php"
 name    = "PHP"
 version = "0.1.0"
 about   = "PHP: coloring, the language server and run"
+mide    = "0.3.0"
 api     = 1
 runs    = ["phpactor", "php"]
